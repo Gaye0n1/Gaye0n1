@@ -1,6 +1,6 @@
-# 양가연 · 소프트웨어 개발자
+# 🐣 양가연 · 소프트웨어 개발자
 
-## 프로젝트
+## 🛠️ 프로젝트
 
 <table>
 <tr><th width="165" align="left">기간</th><th width="145" align="left">프로젝트</th><th width="300" align="left">내용</th><th width="228" align="left">내 역할</th></tr>
@@ -12,14 +12,14 @@
 <tr><td>2025.03&nbsp;&#8209;&nbsp;2025.06</td><td><b>SHydent</b></td><td>수업 중 익명으로 질문하는 서비스</td><td>PM, DB, 학생 웹 화면 (6인)</td></tr>
 </table>
 
-## 논문
+## 📝 논문 (제1저자)
 
 <table>
-<tr><th width="90" align="left">발표</th><th width="428" align="left">논문</th><th width="100" align="left">저자</th><th width="220" align="left">학회</th></tr>
-<tr><td>2026.07</td><td><b>딥러닝 기반 안저 이미지 분석을 통한 당뇨망막병증<br>진단 보조 시스템 연구</b><br><sub>Deep Learning-based Computer-Aided Diagnosis System for Diabetic Retinopathy Using Fundus Image Analysis</sub></td><td><b>제1저자</b></td><td>한국지식정보기술학회<br>2026 하계학술대회</td></tr>
+<tr><th width="90" align="left">발표</th><th width="528" align="left">논문</th><th width="220" align="left">학회</th></tr>
+<tr><td>2026.07</td><td><b>딥러닝 기반 안저 이미지 분석을 통한 당뇨망막병증<br>진단 보조 시스템 연구</b><br><sub>Deep Learning-based Computer-Aided Diagnosis System for Diabetic Retinopathy Using Fundus Image Analysis</sub></td><td>한국지식정보기술학회<br>2026 하계학술대회</td></tr>
 </table>
 
-## 수상
+## 🏅 수상
 
 <table>
 <tr><th width="90" align="left">시기</th><th width="128" align="left">수상</th><th width="400" align="left">대회</th><th width="220" align="left">기관</th></tr>
@@ -27,7 +27,7 @@
 <tr><td>2026.07</td><td><b>논문우수상</b></td><td>하계학술대회 학부생 논문경진대회</td><td>한국지식정보기술학회</td></tr>
 </table>
 
-## 학력 · 교육
+## 🌱 학력 · 교육
 
 <table>
 <tr><th width="90" align="left">구분</th><th width="363" align="left">내용</th><th width="220" align="left">기관</th><th width="165" align="left">시기</th></tr>
@@ -35,7 +35,7 @@
 <tr><td><b>교육</b></td><td>AI와 자바(Spring) 풀스택 과정 · 952시간 수료</td><td>한경닷컴 IT교육센터</td><td>2026.06&nbsp;&#8209;&nbsp;2026.12</td></tr>
 </table>
 
-## 기술 스택
+## 🧩 기술 스택
 
 <table>
 <tr><th width="120" align="left">구분</th><th width="718" align="left">기술</th></tr>
