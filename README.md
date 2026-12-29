@@ -5,7 +5,7 @@
 <table>
 <tr><th width="165" align="left">기간</th><th width="145" align="left">프로젝트</th><th width="300" align="left">내용</th><th width="228" align="left">내 역할</th></tr>
 <tr><td>2026.11&nbsp;&#8209;&nbsp;2026.12</td><td><a href="https://github.com/kbean7/OneSlot"><b>OneSlot</b></a></td><td>회의실 예약·결제 웹 서비스</td><td>결제·환불, 빈자리 알림 (3인)</td></tr>
-<tr><td>2026.10&nbsp;&#8209;&nbsp;2026.11</td><td><a href="https://github.com/Lahmless/k-fincheck"><b>K&#8209;FinCheck</b></a></td><td>실시간 주가·공시 AI 서비스</td><td>로그인 보안, 호출 제한 (4인)<br>사업보고서 RAG (2인 공동)</td></tr>
+<tr><td>2026.10&nbsp;&#8209;&nbsp;2026.11</td><td><a href="https://github.com/Lahmless/k-fincheck"><b>K&#8209;FinCheck</b></a></td><td>실시간 주가·공시·실적을 근거로 AI가 답하는 주식 정보 서비스</td><td>로그인 보안, 호출 제한 (4인)<br>사업보고서 RAG (2인 공동)</td></tr>
 <tr><td>2026.07&nbsp;&#8209;&nbsp;2026.08</td><td><a href="https://github.com/Gaye0n1/us-stock-dashboard"><b>주식 대시보드</b></a></td><td>미국 주식 시세와 손익을 보는 웹</td><td>화면, API 연동 (개인)</td></tr>
 <tr><td>2026.03&nbsp;&#8209;&nbsp;2026.06</td><td><a href="https://github.com/Uzione/pup-arazzi"><b>Pup&#8209;arazzi</b></a></td><td>반려견 피부질환 진단 보조 앱</td><td>PM, 데이터 전처리 (6인)</td></tr>
 <tr><td>2025.09&nbsp;&#8209;&nbsp;2025.12</td><td><b>당뇨망막병증 앱</b></td><td>안저 사진으로 단계를 나누는 앱</td><td>PM, 앱 연동 (3인)</td></tr>
