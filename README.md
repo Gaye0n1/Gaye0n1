@@ -24,7 +24,7 @@
 <table>
 <tr><th width="90" align="left">시기</th><th width="128" align="left">수상</th><th width="400" align="left">대회</th><th width="220" align="left">기관</th></tr>
 <tr><td>2026.12</td><td><b>대상 (팀)</b></td><td>프로젝트 발표회 · K&#8209;FinCheck</td><td>한경닷컴 IT교육센터</td></tr>
-<tr><td>2026.07</td><td><b>논문우수상</b></td><td>하계학술대회 학부생 논문경진대회</td><td>한국지식정보기술학회</td></tr>
+<tr><td>2026.07</td><td><b>우수 논문상</b></td><td>하계학술대회 학부생 논문경진대회</td><td>한국지식정보기술학회</td></tr>
 </table>
 
 ## 🌱 학력 · 교육
